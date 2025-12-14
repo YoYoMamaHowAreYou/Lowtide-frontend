@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Low Tide 🌊</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="app">
+
+    <!-- LOGIN SCREEN -->
+    <div id="loginScreen">
+      <h2>Welcome to Low Tide 🌊</h2>
+      <input id="usernameInput" type="text" placeholder="Enter your username" />
+      <button id="loginBtn">Join</button>
+    </div>
+
+    <!-- CHAT SCREEN -->
+    <div id="chatScreen" class="hidden">
+
+      <!-- STATUS BAR -->
+      <div id="statusBar">
+        <span id="status">offline</span>
+      </div>
+
+      <!-- MAIN FLEX CONTAINER -->
+      <div id="mainContent">
+
+        <!-- CHAT AREA -->
+        <div id="chatArea">
+          <div id="messages"></div>
+          <form id="messageForm">
+            <input id="messageInput" type="text" placeholder="Type a message..." />
+            <button type="submit">Send</button>
+          </form>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside id="sidebar">
+          <!-- USERS -->
+          <section id="users">
+            <h3>Users Online</h3>
+            <ul id="userList"></ul>
+          </section>
+
+          <!-- POLLS -->
+          <section id="pollsWrapper">
+            <h3>Active Polls</h3>
+            <div id="polls"></div>
+          </section>
+
+          <!-- BOTTLES -->
+          <section id="bottlesWrapper">
+            <h3>Bottles</h3>
+            <div id="bottles"></div>
+          </section>
+        </aside>
+
+      </div>
+
+    </div>
+    
+  </div>
+
+  <script src="client.js"></script>
+</body>
+</html>
